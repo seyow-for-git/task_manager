@@ -63,3 +63,4 @@ python -m pytest -v
 ## License
 
 This project is created for Python and Git/GitHub learning.
+- Support task priorities: Low, Medium, High
